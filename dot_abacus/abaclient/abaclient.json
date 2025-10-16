@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "useExternBrowser": false,
+  "notAllowSelfSignCertJx": true,
+  "proxy": {
+    "type": "Direct"
+  },
+  "daysToKeepLogFiles": 30,
+  "daysToKeepJarFiles": 0,
+  "lastCleaningDoneClient": "2025-10-10T16:04:31.421833",
+  "autoUpdate": true,
+  "betaChannel": false,
+  "updateChannel": "RELEASE",
+  "lastUpdateCheck": "2025-10-08T17:01:09.876603",
+  "lastTimeUpdatePosponed": "2025-03-31T16:48:08.963093",
+  "isUpdatePending": false,
+  "showJavaConsole": false,
+  "logAbacusToFile": false,
+  "abaClientManagerSettings": "",
+  "readOnly": false,
+  "deleteBrowserCache": true,
+  "whiteList": [
+    "https://abacus.adesso.ch"
+  ],
+  "lockWhiteList": false,
+  "extendedArguments": ""
+}

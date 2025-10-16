@@ -1,0 +1,7 @@
+#ABACUS LocalClientProperties 2025-10-10_16-04-33-877
+#Fri Oct 10 16:04:33 CEST 2025
+base-url=https\://abacus.adesso.ch
+ULCServer=https\://abacus.adesso.ch/ulcmenu
+LocalStateFile=/Users/michele.marchetti/.abacus/AbacusClientProperties_https   abacus adesso ch ulcmenu
+PID=54639
+LocalCommunicationPort=54863

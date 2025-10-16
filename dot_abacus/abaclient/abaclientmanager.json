@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "lastCleaningDoneManager": "2025-09-04T15:30:50.369542",
+  "managerBounds": {
+    "x": 739,
+    "y": -938,
+    "width": 700,
+    "height": 500
+  },
+  "tileSize": "Medium",
+  "rootTile": {
+    "name": "Installations",
+    "color": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "childTiles": []
+  }
+}

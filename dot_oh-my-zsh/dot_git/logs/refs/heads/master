@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 1c2127727af0ac452292f844ee32306f12906d03 Michele Marchetti <michele.marchetti@adesso.ch> 1741611928 +0100	branch: Created from origin/master
+1c2127727af0ac452292f844ee32306f12906d03 95ef2516697aa764d1d4bb93ad3490584cc118ec Michele Marchetti <michele.marchetti@adesso.ch> 1749200522 +0200	pull --quiet --rebase origin master: Fast-forward
+95ef2516697aa764d1d4bb93ad3490584cc118ec f8022980a3423f25e3d5e1b6a60d2372a2ba006b Michele Marchetti <michele.marchetti@adesso.ch> 1750746472 +0200	pull --quiet --rebase origin master: Fast-forward
+f8022980a3423f25e3d5e1b6a60d2372a2ba006b 5c804257ceb5b3062b876afae290adf72c474aad Github Action <github-action@users.noreply.github.com> 1753946879 +0200	pull --quiet --rebase origin master: Fast-forward
+5c804257ceb5b3062b876afae290adf72c474aad d57775d89e15687b87eef990b864492d6c973238 Github Action <github-action@users.noreply.github.com> 1759132602 +0200	pull --quiet --rebase origin master: Fast-forward
